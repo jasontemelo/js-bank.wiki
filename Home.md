@@ -1,0 +1,3 @@
+Welcome to the js-bank wiki!
+
+I created JSBank, a simple browser-based banking app using HTML and CSS with JavaScript functionality. The goal of this project was to demonstrate my knowledge of JavaScript data structures and algorithms. Compared to my first project with was Dragon Slayer, JSBank makes use of arrays and objects to store data (user accounts) and dynamic features like account movements, fading text (hiding/displaying CSS styles), and a countdown timer that logs out the user unless they perform an activity.
